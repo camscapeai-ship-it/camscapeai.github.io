@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Camscape AI | AI & Digital Solutions</title>
+
+<meta name="description" content="Camscape AI provides AI-powered digital solutions and professional services.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #172033;
+    background: #f8fafc;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,255,255,0.95);
+    border-bottom: 1px solid #e5e7eb;
+}
+
+nav {
+    max-width: 1150px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #2563eb;
+}
+
+.logo span {
+    color: #111827;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #374151;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #2563eb;
+}
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #eff6ff, #ffffff);
+}
+
+.hero-container {
+    max-width: 1150px;
+    width: 100%;
+    margin: auto;
+    padding: 80px 25px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #2563eb;
+}
+
+.hero p {
+    font-size: 19px;
+    color: #64748b;
+    max-width: 650px;
+    margin-bottom: 35px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.primary {
+    background: #2563eb;
+    color: white;
+}
+
+.secondary {
+    background: white;
+    color: #2563eb;
+    border: 2px solid #2563eb;
+}
+
+.hero-card {
+    background: white;
+    padding: 45px;
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(37,99,235,0.15);
+    text-align: center;
+}
+
+.hero-card .icon {
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+
+section {
+    padding: 90px 25px;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.section-title p {
+    color: #64748b;
+}
+
+.about {
+    background: white;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-box {
+    background: #eff6ff;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.about-box h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.services {
+    background: #f8fafc;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #e5e7eb;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.card-icon {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #64748b;
+}
+
+.why {
+    background: white;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.why-item {
+    text-align: center;
+    padding: 25px;
+}
+
+.why-item strong {
+    display: block;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.careers {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+}
+
+.careers .section-title p {
+    color: #dbeafe;
+}
+
+.career-box {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+.contact {
+    background: #f8fafc;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-info {
+    background: #172033;
+    color: white;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.contact-info p {
+    margin: 15px 0;
+    color: #cbd5e1;
+}
+
+form {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid #e5e7eb;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+footer {
+    background: #111827;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer strong {
+    color: white;
+}
+
+@media (max-width: 850px) {
+
+    nav ul {
+        display: none;
+    }
+
+    .hero-container,
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .service-grid,
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+    <div class="logo">Camscape<span>AI</span></div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#careers">Careers</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-container">
+
+    <div>
+        <h1>Building the Future with <span>AI</span></h1>
+
+        <p>
+            Camscape AI delivers innovative AI-powered digital solutions
+            designed to help businesses work smarter, faster and better.
+        </p>
+
+        <div class="buttons">
+            <a href="#services" class="btn primary">Explore Services</a>
+            <a href="#contact" class="btn secondary">Contact Us</a>
+        </div>
+    </div>
+
+    <div class="hero-card">
+        <div class="icon">🤖</div>
+        <h2>AI-Powered Solutions</h2>
+        <p>
+            Technology, innovation and intelligent solutions
+            for the digital future.
+        </p>
+    </div>
+
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="container">
+
+<div class="section-title">
+    <h2>About Camscape AI</h2>
+    <p>Innovation with purpose.</p>
+</div>
+
+<div class="about-grid">
+
+<div>
+    <h3>Our Mission</h3>
+
+    <p>
+        Our mission is to make intelligent technology more accessible
+        and useful for businesses and individuals. We combine human
+        expertise with artificial intelligence to create practical
+        digital solutions.
+    </p>
+
+    <br>
+
+    <p>
+        Camscape AI focuses on quality, innovation, efficiency and
+        continuous improvement.
+    </p>
+</div>
+
+<div class="about-box">
+    <h3>What We Believe</h3>
+    <p>
+        AI should not simply replace processes.
+        It should improve them, empower people and create new
+        opportunities.
+    </p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="services" id="services">
+<div class="container">
+
+<div class="section-title">
+    <h2>Our Services</h2>
+    <p>Professional solutions for the digital age.</p>
+</div>
+
+<div class="service-grid">
+
+<div class="card">
+    <div class="card-icon">🤖</div>
+    <h3>AI Solutions</h3>
+    <p>
+        AI-powered solutions designed to improve productivity,
+        automation and business processes.
+    </p>
+</div>
+
+<div class="card">
+    <div class="card-icon">💻</div>
+    <h3>Digital Solutions</h3>
+    <p>
+        Modern digital tools and solutions tailored to business needs.
+    </p>
+</div>
+
+<div class="card">
+    <div class="card-icon">📊</div>
+    <h3>Data & Analytics</h3>
+    <p>
+        Transform information into useful insights for better decisions.
+    </p>
+</div>
+
+<div class="card">
+    <div class="card-icon">🎨</div>
+    <h3>Creative Services</h3>
+    <p>
+        Professional digital content, design and creative solutions.
+    </p>
+</div>
+
+<div class="card">
+    <div class="card-icon">⚙️</div>
+    <h3>Process Automation</h3>
+    <p>
+        Reduce repetitive work through intelligent automation.
+    </p>
+</div>
+
+<div class="card">
+    <div class="card-icon">🚀</div>
+    <h3>Business Support</h3>
+    <p>
+        Practical technology solutions that help businesses grow.
+    </p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="why">
+<div class="container">
+
+<div class="section-title">
+    <h2>Why Choose Camscape AI?</h2>
+</div>
+
+<div class="why-grid">
+
+<div class="why-item">
+    <strong>Innovation</strong>
+    <p>We embrace new technologies.</p>
+</div>
+
+<div class="why-item">
+    <strong>Quality</strong>
+    <p>We focus on reliable solutions.</p>
+</div>
+
+<div class="why-item">
+    <strong>Efficiency</strong>
+    <p>We simplify complex processes.</p>
+</div>
+
+<div class="why-item">
+    <strong>Growth</strong>
+    <p>We build solutions for the future.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="careers" id="careers">
+<div class="container">
+
+<div class="section-title">
+    <h2>Careers & Internships</h2>
+    <p>Learn, grow and build the future with us.</p>
+</div>
+
+<div class="career-box">
+    <p>
+        Interested in technology, artificial intelligence and digital
+        innovation? Explore opportunities to learn new skills and
+        gain practical experience with Camscape AI.
+    </p>
+
+    <br>
+
+    <a href="#contact" class="btn secondary">Enquire Now</a>
+</div>
+
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container">
+
+<div class="section-title">
+    <h2>Contact Us</h2>
+    <p>Let's discuss your requirements.</p>
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-info">
+    <h2>Camscape AI</h2>
+
+    <p>📧 Email: camscapeai@gmail.com</p>
+
+    <p>💼 AI & Digital Solutions</p>
+
+    <p>
+        Have a project, service requirement or career enquiry?
+        Get in touch with our team.
+    </p>
+</div>
+
+<form onsubmit="submitForm(event)">
+
+    <input type="text" placeholder="Your Name" required>
+
+    <input type="email" placeholder="Your Email" required>
+
+    <select required>
+        <option value="">Select Enquiry Type</option>
+        <option>Service Enquiry</option>
+        <option>Career</option>
+        <option>Internship</option>
+        <option>General Enquiry</option>
+    </select>
+
+    <textarea placeholder="Tell us about your requirement..." required></textarea>
+
+    <button type="submit">Send Enquiry</button>
+
+</form>
+
+</div>
+</div>
+</section>
+
+<footer>
+    <p>© 2026 <strong>Camscape AI</strong>. All Rights Reserved.</p>
+</footer>
+
+<script>
+function submitForm(event) {
+    event.preventDefault();
+
+    alert(
+        "Thank you for contacting Camscape AI! " +
+        "Please email camscapeai@gmail.com for your enquiry."
+    );
+}
+</script>
+
+</body>
+</html>
